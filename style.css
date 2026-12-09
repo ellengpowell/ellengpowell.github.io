@@ -116,11 +116,6 @@ p { margin: 0 0 1rem; }
   display: block; width: 100%; height: auto; border-radius: 6px;
   border: 1px solid var(--rule);
 }
-.portrait-placeholder {
-  aspect-ratio: 769 / 975; border-radius: 6px; border: 1px dashed #a9bdb7; background: var(--tint);
-  display: flex; align-items: center; justify-content: center; color: var(--muted);
-  font-family: var(--sans); font-size: 0.85rem; text-align: center; padding: 1rem;
-}
 .intro p:last-child { margin-bottom: 0; }
 
 /* People */
@@ -132,6 +127,7 @@ p { margin: 0 0 1rem; }
 /* Figures and video */
 figure { margin: 1.75rem 0; }
 figure img { display: block; max-width: 100%; height: auto; margin: 0 auto; }
+.figure-blend img { mix-blend-mode: multiply; } /* lets the white background take the page colour */
 figcaption {
   font-family: var(--sans); font-size: 0.88rem; line-height: 1.5; color: var(--muted);
   margin-top: 0.6rem; text-align: center;

@@ -13,7 +13,7 @@ within a minute or two.
 | `teaching.html` | Teaching |
 | `style.css` | Look of all pages (colours, fonts, layout) |
 | `pubs.js` | Loads the publication list from ORCID |
-| `images/` | Banner and figures |
+| `images/` | Banner, headshot and GFF figure |
 | `fonts/` | Source Serif 4 font (SIL Open Font License) |
 
 ## Editing a page on github.com
@@ -39,4 +39,4 @@ saved copy of the list, shown only if ORCID can't be reached.
 
 `images/banner.webp` shows level lines of a (lightly smoothed) sample of the discrete
 Gaussian free field, with the zero level line drawn darker; `images/gff-simulation.webp`
-is a surface plot of a discrete GFF sample.
+is Ellen's simulation of the discrete planar GFF; `images/ellen-powell.jpg` is the headshot.
