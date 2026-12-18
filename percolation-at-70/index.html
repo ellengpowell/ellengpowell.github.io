@@ -38,10 +38,14 @@
     .speakers { list-style: none; padding: 0; margin: 0 0 1rem; columns: 2; column-gap: 2rem; }
     .speakers li { padding: 0.2rem 0; break-inside: avoid; }
     .speakers li::before { content: ""; display: inline-block; width: 0.45rem; height: 0.45rem; background: var(--gold); margin-right: 0.6rem; vertical-align: 0.15em; }
+    .support { display: flex; align-items: center; gap: 1.5rem; }
+    .support img { display: block; width: 11rem; height: auto; background: #fff; border-radius: 6px; }
+    .support p { margin: 0; }
     .note { font-family: var(--sans); font-size: 0.92rem; color: var(--muted); }
     @media (max-width: 40rem) {
       .key-facts { grid-template-columns: 1fr; }
       .speakers { columns: 1; }
+      .support { flex-direction: column; align-items: flex-start; }
       .masthead .wrap { min-height: 11rem; }
     }
   </style>
@@ -79,7 +83,7 @@
     </div>
 
     <h2 id="about">About the workshop</h2>
-    <p>This three-day workshop marks seventy years since the seminal 1957 work of Broadbent and Hammersley, which introduced the mathematical theory of percolation. It will showcase recent developments in percolation theory and bring together the community currently working on percolation and related topics.</p>
+    <p>This three-day workshop is a <a href="https://www.maths.dur.ac.uk/lms/">Durham Symposium</a>. It marks seventy years since the seminal 1957 work of Broadbent and Hammersley, which introduced the mathematical theory of percolation. It will showcase recent developments in percolation theory and bring together the community currently working on percolation and related topics.</p>
     <p class="memorial">The workshop is held in memory of Professor Mikhail (Misha) Menshikov, who died in May 2026. Misha spent more than twenty-five years at Durham and was a central figure in its probability group. His fundamental work on percolation has had a lasting influence on probability theory.</p>
 
     <h2 id="speakers">Speakers</h2>
@@ -108,12 +112,18 @@
 
     <h2 id="venue">Venue and travel</h2>
     <p>The workshop takes place in Durham University’s <a href="https://www.google.com/maps/search/?api=1&amp;query=Mathematical+Sciences+and+Computer+Science+Building%2C+Upper+Mountjoy%2C+Durham+DH1+3LE">Mathematical Sciences and Computer Science building</a>. Talks will be in MCS001.</p>
-    <p>From within the UK, the easiest transportation is usually to travel by train to Durham. If you are flying it is most convenient to fly to Newcastle. From Newcastle airport you can take the metro to Newcastle Central Station (travel time about 35 minutes), and then take a train to Durham (travel time about 12 minutes). Alternatively, you can take a taxi to Durham.</p>
-    <p>From Durham Station, it is a relatively short walk (approximately 30 minutes) to the maths department. Alternatively, you can take a local bus. See <a href="https://maps.app.goo.gl/gCeUE9X59zd15yxv9">this route map</a>.</p>
+    <p>From within the UK, the easiest transportation is usually to travel by train to Durham. If you are flying it is most convenient to fly to Newcastle. From Newcastle airport you can take the metro to Newcastle Central Station (travel time about 35 minutes), and then take a train to Durham (travel time about 12 minutes). Alternatively, you can take a taxi to Durham. From Durham Station, it is a relatively short walk (approximately 30 minutes) to the maths department. Alternatively, you can take a local bus. See <a href="https://maps.app.goo.gl/gCeUE9X59zd15yxv9">this route map</a>.</p>
 
     <h2 id="organisers">Organisers</h2>
     <p>Irene Ayuso Ventura, Sunil Chhita, Tyler Helmuth, Ellen Powell, Debleena Thacker, Andrew Wade and Clare Wallace (Durham University).</p>
     <p class="note">Questions? Contact Ellen Powell: ellen_dot_g_dot_powell_at_durham.ac.uk</p>
+
+
+    <h2 id="support">Support</h2>
+    <div class="support">
+      <a href="https://www.durham.ac.uk/"><img src="../images/durham-university-logo.png" width="442" height="204" alt="Durham University"></a>
+      <p>We gratefully acknowledge support from the <a href="https://www.appliedprobability.org/">Applied Probability Trust</a> and <a href="https://www.durham.ac.uk/">Durham University</a>.</p>
+    </div>
 
   </div>
 </main>
